@@ -1,0 +1,9 @@
+def fix_order(lst):
+    # Просто сортируем список по убыванию. 
+    # Python сам "переместит" тот самый элемент на нужное место.
+    lst.sort(reverse=True) 
+    return lst
+
+# Проверка:
+broken_list = [10, 8, 7, 20, 5, 3] # 20 стоит не на месте
+print("Исправленный:", fix_order(broken_list))

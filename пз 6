@@ -1,0 +1,12 @@
+def average_k_to_l(lst, k, l):
+    total = 0
+    count = 0
+    # Идём по списку от индекса k-1 до l (range не включает правую границу, поэтому пишем l)
+    for i in range(k - 1, l):
+        total += lst[i]
+        count += 1
+    return total / count
+
+# Проверка:
+my_list = [10, 20, 30, 40, 50, 60] # N=6
+print("Среднее:", average_k_to_l(my_list, 2, 4)) # от 20 до 40 = (20+30+40)/3 = 30.0

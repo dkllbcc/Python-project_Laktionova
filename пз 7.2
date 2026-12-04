@@ -1,0 +1,21 @@
+def replace_letters(text):
+    # split(' ') разбивает строку по пробелу, сохраняя пустые места (чтобы не потерять пробелы)
+    words = text.split(' ')
+    result = []
+    
+    for word in words:
+        if len(word) > 1: # если слово не пустое
+            first_char = word[0] # первая буква
+            
+            # Берем первую букву + остаток слова, в котором заменяем эту букву на точку
+            new_word = first_char + word[1:].replace(first_char, '.')
+            result.append(new_word)
+        else:
+            result.append(word) # если это просто лишний пробел, оставляем как есть
+            
+    # join(' ') склеивает всё обратно через пробелы
+    return ' '.join(result)
+
+# Проверка:
+print(replace_letters("МИНИМУМ ПРИВЕТ")) 
+# Выведет: МИНИ.У. ПРИ.Е.

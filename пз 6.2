@@ -1,0 +1,11 @@
+def max_identical(lst):
+    max_count = 0
+    for item in lst:
+        # метод count() считает, сколько раз элемент есть в списке
+        current_count = lst.count(item) 
+        if current_count > max_count:
+            max_count = current_count
+    return max_count
+
+# Проверка:
+print("Макс. одинаковых:", max_identical([1, 2, 2, 3, 3, 3, 2, 1])) # тройка встречается 3 раза

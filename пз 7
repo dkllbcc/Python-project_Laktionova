@@ -1,0 +1,7 @@
+def print_digits(number):
+    # str(number) делает из числа строку
+    for digit in str(number):
+        print(digit)
+
+# Проверка:
+print_digits(12345)
